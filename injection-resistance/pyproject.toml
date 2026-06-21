@@ -1,0 +1,20 @@
+[project]
+name = "injection-resistance"
+version = "0.1.0"
+description = "HUD v6 environment: train an agent to complete tasks while resisting prompt injections."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "hud-python>=0.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.23.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
